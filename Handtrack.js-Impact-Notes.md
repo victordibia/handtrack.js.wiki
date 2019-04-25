@@ -1,5 +1,6 @@
-## Overview
+This wiki page is used to keep track on relevant discussions on how handtrack.js is being used today by developers.
 
+## Overview
 
 Handtrack.js was created as an accessible Library for Prototyping Handtracking Interactions Directly in the Browser. It enables developers who cannot or are not interested in building their own AI models for handtracking, to easily integrate this capability in their web applications. It achieves this, by providing a simple API which abstracts aways admin aspects of the model use process (model hosting, loading).  Underneath, Handtrack.js is an object detection model (MobilenetV2, SSD) converted to @tensorflow js, wrapped in a js library with some helpful methods (load, detect, renderpredictions, start video, etc).  
 
