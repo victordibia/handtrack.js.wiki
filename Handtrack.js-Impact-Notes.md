@@ -6,9 +6,9 @@ Handtrack.js was created as an accessible Library for Prototyping Handtracking I
 
 ## Some Stats
 
-* 1000 stars on Github
-* [Demo](https://victordibia.github.io/handtrack.js/#/) viewed over 10k times 
-* [Blog Post](https://hackernoon.com/handtrackjs-677c29c1d585) viewed over 22k times.
+* 1000+ stars on Github
+* [Demo](https://victordibia.github.io/handtrack.js/#/) viewed over 10k times (as of 05/01.2019) 
+* [Blog Post](https://hackernoon.com/handtrackjs-677c29c1d585) viewed over 22k times. (as of 05/01.2019) 
 * Over [100 code files](https://github.com/search?q=handtrack.js&type=Code) on Github (Javascript, HTML) integrate the Handtrack.js library for prototyping.
 * Handtrack.js has been integrated in multiple student projects (including an in progress application to help children with learning disabilities point and interact with interfaces).
 
