@@ -1,7 +1,7 @@
 ## A Collection of Projects that use Handtrack.js
 
 * [Skyfall + Handtrack.js]
-* [Jammerjs]
+* [Jammerjs](Jammerjs)
 
 ### Bingo
 sdfd
