@@ -4,6 +4,7 @@
 ### [Handsfreejs](https://github.com/BrowseHandsfree/handsfree.js)
 Easily add head, face, arm, hand, and voice interfaces to your projects 
 
+https://twitter.com/BrowseHandsfree/status/1128454097009401856
 
 ### [Skyfall + Handtrack.js](https://codepen.io/victordibia/full/aGpRZV) 
 
