@@ -1,5 +1,9 @@
 ## A Collection of Projects that use Handtrack.js
 
+### [Molecular Playground usin JMol](https://github.com/onocy/mol_play_python) 
+The Molecular playground created by the University of University of Massachusetts at Amherst, is a system for displaying large-scale interactive molecules in prominent public spaces. A new version being [developed here](https://github.com/onocy/mol_play_python) uses handtrackjs (python) for gesture interaction.
+
+<img src="https://github.com/onocy/mol_play_python/blob/master/assets/motion.gif" width="100%">
 
 ### [Handsfreejs](https://github.com/BrowseHandsfree/handsfree.js)
 Easily add head, face, arm, hand, and voice interfaces to your projects 
